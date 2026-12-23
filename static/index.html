@@ -6,18 +6,33 @@
 	<meta name='darkreader-lock'> <!-- Tells DR to fuck off -->
 	<meta name='theme-color' content='black'>
 	<meta name='color-scheme' content='dark'>
-	<title>Audio visualiser</title>
+	<title>desk</title>
 	<link rel='icon' href='https://roz.is-a-kitty.cat/favicon.ico'>
 	<link rel='apple-touch-icon' href='https://roz.is-a-kitty.cat/favicon.ico'>
 	<link rel='stylesheet' href='css/index.css'>
 
-	<meta property='og:title' content='silly audio visualiser'>
-	<meta property='og:description' content='cool circle :o'>
+	<meta property='og:title' content='idk'>
+	<meta property='og:description' content='idk'>
 	<meta property='og:image' content='https://roz.is-a-kitty.cat/favicon.ico'>
 	<meta property='og:locale' content='en_GB'>
 </head>
 <body>
+	<div id='stage'>
+		<div class='drawer' id='website-drawer'><p>a note for you</p></div>
+		<div class='drawer' id='drawing-drawer'><p>a drawing</p></div>
+		<div class='drawer' id='map-drawer'><p>a special place</p></div>
+		<div class='drawer' id='list-drawer'><p>a list</p></div>
+		<div class='drawer' id='song-drawer'><p>our song</p></div>
 
+		<div id='desk'>
+			<div class='object' id='website'></div>
+			<div class='object' id='drawing'></div>
+			<div class='object' id='map'></div>
+			<div class='object' id='list'></div>
+			<div class='object' id='song'></div>
+			<div id='magnifying-glass'></div>
+		</div>
+	</div>
 	<script src='js/index.js'></script>
 </body>
 </html>
